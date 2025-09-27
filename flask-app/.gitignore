@@ -1,0 +1,9 @@
+# Virtual Environment
+venv/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Flask specific (if you had an 'instance' folder, but not necessary here)
+instance/

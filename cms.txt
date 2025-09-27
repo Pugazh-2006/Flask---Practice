@@ -1,0 +1,8 @@
+pip install flask
+pip install virtualenv
+pip install requests
+
+
+virtualenv venv           
+venv\Scripts\activate    
+flask --app app run
